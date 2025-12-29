@@ -46,3 +46,9 @@ Performing EDA is like **being a detective at a crime scene.** First, you secure
 ## Environment
 
 - [Speed up your data science workflow with uv](https://medium.com/@kctchathuranga/speed-up-your-data-science-workflow-with-uv-a-modern-python-package-manager-6264c86209d7)
+
+## Resources
+
+- [Python Data Analysis Portfolio Project - Book Sales EDA](https://youtu.be/rAI4ITRMkTY?list=PLTsu3dft3CWhLHbHTTzvG3Vx8XDWemG17)
+- [Python Data Analysis Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+- [Python Data Analysis Handbook GitHub](https://github.com/jakevdp/PythonDataScienceHandbook)
